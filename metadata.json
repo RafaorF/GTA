@@ -1,0 +1,9 @@
+{
+  "name": "VideoGemini Pro Browser for FiveM",
+  "description": "A high-performance, AI-enhanced web browser interface designed for FiveM NUI integration, featuring Gemini-powered page insights and a sleek dark-themed UI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
